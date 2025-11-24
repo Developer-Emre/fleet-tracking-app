@@ -2,6 +2,12 @@
 
 A modern, real-time fleet tracking application built with Next.js 15, TypeScript, and Google Maps integration. Features live vehicle tracking, passenger management, and operation coordination with WebSocket support.
 
+## 📷 Screenshots
+
+### Real-time Vehicle Tracking
+![Real-time Fleet Tracking](./images/realtime-tracking.png)
+*Live vehicle movement with WebSocket updates on Google Maps*
+
 ## 🚀 Features
 
 - **Real-time Vehicle Tracking** - Live GPS location updates via WebSocket
